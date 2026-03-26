@@ -11,7 +11,7 @@ V = I × R
 - Calculate Resistance
 
 ## Tech Used
-- Python (Basic)
+- Python
 
 ## Author
 Divansh Bains
