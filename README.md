@@ -1,17 +1,24 @@
-# Ohm's Law Calculator
+# Circuit Analyzer CLI
 
-A simple Python CLI tool to calculate Voltage, Current, or Resistance using Ohm's Law.
-
-## Formula
-V = I × R
+A Python-based command line tool for analyzing basic electrical circuits using fundamental laws.
 
 ## Features
-- Calculate Voltage
-- Calculate Current
-- Calculate Resistance
+- Ohm’s Law calculations (Voltage, Current, Resistance)
+- Power calculation
+- Input validation and error handling
+- Session based calculation history
 
-## Tech Used
+## Concepts Used
+- Ohm’s Law
+- Electrical Power Formula
+
+## Tech Stack
 - Python
+
+## Future Improvements
+- GUI using Tkinter
+- Graph plotting
+- File based history storage
 
 ## Author
 Divansh Bains
